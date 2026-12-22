@@ -1,0 +1,13 @@
+PERSONAL BOT — Render Deployment
+
+1. Push this project to a PRIVATE GitHub repository.
+2. Render → New → Blueprint → connect the repository.
+3. render.yaml uses a Background Worker for Telegram long polling.
+4. Set BOT_TOKEN to a NEW token from @BotFather and MAIN_ADMIN_ID to your numeric Telegram user ID.
+5. Deploy and check logs for the startup message.
+
+Important:
+- If the previous archive exposed a real BotFather token, revoke it with /revoke and create a new one.
+- Persistent disk may require a paid Render instance.
+- External game servers may disconnect sessions or expire credentials; hosting configuration cannot guarantee 100% uptime.
+- The session expiry checker now starts only once, and duplicate per-user TCP tasks are cancelled before reconnect/login.

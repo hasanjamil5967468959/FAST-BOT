@@ -1,0 +1,18 @@
+services:
+  - type: worker
+    name: personal-bot
+    runtime: python
+    plan: starter
+    buildCommand: python -m pip install --upgrade pip && python -m pip install -r requirements.txt
+    startCommand: python -u bot.py
+    disk:
+      name: personal-bot-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: MAIN_ADMIN_ID
+        sync: false
+      - key: DB_FILE
+        value: /var/data/hasan_bot_data.json

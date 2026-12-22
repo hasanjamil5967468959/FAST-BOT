@@ -1,0 +1,10 @@
+requests
+pycryptodome
+protobuf
+httpx
+psutil
+google-play-scraper
+protobuf-decoder
+aiohttp
+cfonts
+python-telegram-bot>=20.0
